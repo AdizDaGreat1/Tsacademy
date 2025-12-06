@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tsacademy class</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- header -->
+    <header>
+      <!-- navigation bar -->
+      <nav id="navbar">
+        <!-- logo -->
+        <div id="topLogo">
+          <a href="#">
+            <h2>Flynx</h2>
+          </a>
+        </div>
+        <!-- hamburger menu button -->
+        <button id="hamburger" class="hamburger">
+          <ion-icon name="menu-outline"></ion-icon>
+        </button>
+        <!-- navigation links -->
+        <div class="nav-menu">
+          <ul class="nav-Links">
+            <li><a href="#" class="nav-link">Home</a></li>
+            <li><a href="#" class="nav-link">About Us</a></li>
+            <!-- dropdown menu -->
+            <li class="Dropdown">
+              <a href="#" class="nav-link">Categories</a>
+              <div class="dropdown-content">
+                <a href="#" class="content-dropdown">Clothes</a>
+                <a href="#" class="content-dropdown">Shoes</a>
+                <a href="#" class="content-dropdown">Gadgets</a>
+              </div>
+            </li>
+            <li><a href="#" class="nav-link">Deals</a></li>
+            <li><a href="#" class="nav-link">What's new</a></li>
+          </ul>
+        </div>
+        <!-- search bar -->
+        <div class="search-bar">
+          <input type="text" placeholder="Search for items" /><button>
+            <ion-icon name="search-outline"></ion-icon>
+          </button>
+        </div>
+        <!-- cart and sign-in -->
+        <div class="cart-sign">
+          <div class="sign">
+            <button id="sign-in">Sign-in</button>
+          </div>
+          <div class="cart">
+            <a href="#"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- main -->
+    <main>
+      <!-- carousel -->
+      <div class="carousel-container">
+        <div class="carousel-slides">
+          <!-- first slide
+          <div class="carousel-slide1">
+            <div class="welcome-first">
+              <h1>Welcome to Flynx</h1>
+              <p>Your one-stop shop for everything!</p>
+              <button id="shop-now">Shop Now</button>
+            </div>
+            <div class="welcome-second">
+              <img
+                src="/landing page images/carousel images/WhatsApp_Image_2025-12-03_at_20.09.59-removebg-preview.png"
+                alt=""
+              />
+            </div>
+          </div> -->
+          <!-- second slide -->
+          <!-- <div class="carousel-slide2">
+            <div class="shoe-first">
+              <h1>Trendy Shoes Collection</h1>
+              <p>Step into style with our latest shoe arrivals!</p>
+              <button id="browse-shoes">Browse Shoes</button>
+            </div>
+            <div class="shoe-second">
+              <img
+                src="/landing page images/carousel images/222046923_cee18cde-8dbd-4316-a7ff-3eb19e49d11c-removebg-preview.png"
+                alt=""
+              />
+            </div>
+          </div> -->
+          <!-- third slide -->
+          <div class="carousel-slide3">
+            <div class="technology-first">
+              <h1>Latest Technology Gadgets</h1>
+              <p>Upgrade your tech game with our newest arrivals!</p>
+              <button id="explore-tech">Explore Now</button>
+            </div>
+            <div class="technology-second">
+              <img
+                src="/landing page images/carousel images/side-view-man-with-virtual-reality-headset-removebg-preview.png"
+                alt=""
+              />
+            </div>
+          </div>
+          <!-- fourth slide -->
+          <div class="carousel-slide4">
+            <div class="clothes-first">
+              <h1>Fashionable Clothes Collection</h1>
+              <p>Discover the latest trends in fashion!</p>
+              <button id="view-clothes">View Collection</button>
+            </div>
+            <div class="clothes-second">
+              <img
+                src="/landing page images/carousel images/handsome-man-with-hat-posing-removebg-preview.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+        <!-- carousel navigation buttons -->
+        <button class="carousel-btn prev" id="prev-btn">
+          <ion-icon name="chevron-back-outline"></ion-icon>
+        </button>
+        <button class="carousel-btn next" id="next-btn">
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+        </button>
+      </div>
+    </main>
+    <!-- footer -->
+    <footer></footer>
+
+    <!-- script files -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>

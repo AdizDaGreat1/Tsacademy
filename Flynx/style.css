@@ -1,0 +1,340 @@
+* {
+  padding: 0;
+  /* outline: 1px solid red; */
+  margin: 0;
+  box-sizing: border-box;
+}
+/* header */
+header {
+  width: 100%;
+  height: 90px;
+  height: 110px;
+  border-bottom: 10px solid #3b4fdf;
+}
+/* header border */
+header:hover {
+  border-bottom: 10px solid yellow;
+}
+#hamburger {
+  display: none;
+}
+/* links */
+a {
+  text-decoration: none;
+  color: black;
+}
+/* navbar */
+#navbar {
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+/* logo */
+#topLogo h2 {
+  font-family: 'poppins', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin-left: 25px;
+  color: #3b4fdf;
+}
+/* logo hover */
+#topLogo h2:hover {
+  cursor: pointer;
+  opacity: 0.7;
+  color: yellow;
+}
+/* navbar menu */
+.nav-Links {
+  list-style: none;
+  align-items: center;
+  display: flex;
+  justify-items: space-around;
+  justify-content: center;
+}
+/* navbar links sub */
+.nav-link {
+  padding: 0 12px 2px 12px;
+  align-items: center;
+  justify-content: center;
+  color: #3b4fdf;
+  font-weight: bold;
+  position: relative;
+}
+/* after effect on navbar */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  background: yellow;
+  transition: width 0.4s;
+}
+/* on hover effect on navbar */
+.nav-link:hover::after {
+  width: 100%;
+  color: yellow;
+}
+/* categories dropdown */
+.Dropdown {
+  position: relative;
+}
+/* dropdown content */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  top: 20px;
+  left: 0;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+/* dropdown links */
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+/* dropdown links hover effects */
+.dropdown-content a:hover {
+  background-color: #3b4fdf;
+  color: white;
+  opacity: 0.6;
+}
+/* dropdown */
+.Dropdown:hover .dropdown-content {
+  display: block;
+}
+/* search bar */
+.search-bar {
+  width: 220px;
+  position: relative;
+}
+/* search bar input */
+.search-bar input {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  padding: 5px 10px;
+  font-display: fallback;
+}
+/* search bar input focus effect */
+.search-bar input:focus {
+  outline: #3b4fdf;
+  border: 2px solid #3b4fdf;
+}
+/* search bar button */
+.search-bar button {
+  position: absolute;
+  right: 10px;
+  height: 26px;
+  width: 30px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding-top: 4px;
+  outline: #3b4fdf;
+}
+/* search bar button on hover */
+.search-bar button:hover ion-icon {
+  color: #3b4fdf;
+  font-size: 22px;
+}
+/* search bar icon */
+.search-bar ion-icon {
+  font-size: 20px;
+  color: grey;
+}
+/* cart and sign-in button */
+.cart-sign {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 150px;
+}
+/* sign-in button */
+.sign button {
+  height: 28px;
+  width: 80px;
+  cursor: pointer;
+  background: #3b4fdf;
+  color: white;
+  border: none;
+  font-size: 14px;
+  border-radius: 7px;
+  justify-items: center;
+}
+/* sign-in button hover effect */
+.sign button:hover {
+  background: white;
+  color: yellow;
+  /* transition: ease-in-out 0.5s; */
+  border: 2px yellow solid;
+  font-weight: bold;
+}
+/* cart icon */
+.cart ion-icon {
+  font-size: 27px;
+  color: black;
+  cursor: pointer;
+  margin-bottom: 0;
+}
+/* carousel container */
+.carousel-container {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 2px;
+  position: relative;
+  overflow-x: hidden;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #ffff;
+}
+/* carousel container p element */
+.carousel-slides p {
+  font-size: 20px;
+  padding-left: 70px; 
+  margin: 8px 0 26px 0;
+}
+/* carousel slides */
+.carousel-slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+/* carousel first slide */
+.carousel-slide1 {
+  min-width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  background-color: orangered;
+}
+/* carousel slide one h1 */
+.carousel-slide1 h1{
+  font-size: 60px;
+}
+/* slide one button */
+.carousel-slide1 button{
+  height: 28px;
+  width: 80px;
+  cursor: pointer;
+  background: white;
+  color: orangered;
+  border: none;
+  font-size: 14px;
+  border-radius: 7px;
+  justify-items: center;
+  text-align: center;
+  margin-left: 470px;
+  font-weight: bold;
+}
+/* carousel button hover effect */
+.carousel-slide1 button:hover {
+  background: orangered;
+  color: white;
+  /* transition: ease-in-out 0.5s; */
+  border: 2px white solid;
+  font-weight: bolder;
+}
+/* carousel second slide  */
+.carousel-slide2 {
+  min-width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  background: greenyellow;
+}
+/* carousel slide two h1 */
+.carousel-slide2 h1{
+  font-size: 40px;
+}
+/* slide two button */
+.carousel-slide2 button{
+  height: 28px;
+  width: 120px;
+  cursor: pointer;
+  background: white;
+  color: greenyellow;
+  border: none;
+  font-size: 14px;
+  border-radius: 7px;
+  justify-items: center;
+  text-align: center;
+  margin-left: 410px;
+  font-weight: bold;
+}
+/* carousel button hover effect */
+.carousel-slide2 button:hover {
+  background: greenyellow;
+  color: white;
+  /* transition: ease-in-out 0.5s; */
+  border: 2px white solid;
+  font-weight: bolder;
+}
+/* carousel third slide  */
+.carousel-slide3 {
+  min-width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: rgb(124, 14, 202);
+}
+/* carousel slide two h1 */
+.carousel-slide3 h1{
+  font-size: 40px;
+}
+/* slide two button */
+.carousel-slide3 button{
+  height: 28px;
+  width: 120px;
+  cursor: pointer;
+  background: white;
+  color: rgb(124, 14, 202);
+  border: none;
+  font-size: 14px;
+  border-radius: 7px;
+  justify-items: center;
+  text-align: center;
+  margin-left: 440px;
+  font-weight: bold;
+}
+/* carousel button hover effect */
+.carousel-slide3 button:hover {
+  background: rgb(124, 14, 202);
+  color: white;
+  /* transition: ease-in-out 0.5s; */
+  border: 2px white solid;
+  font-weight: bolder;
+}
+.carousel-slide3 .technology-second{
+  height: 100%;
+  width: 50%;
+}
+/* carousel slide three img */
+.carousel-slide3 img{
+  height: 100%;
+  padding-right: 290px;
+  transform: scaleX(-1);
+}
+/* carousel fourth slide */
+.carousel-slide4 {
+  min-width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+}
+
